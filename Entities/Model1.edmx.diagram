@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edmx:Edmx xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx" Version="3.0">
+  <edmx:Designer>
+    <edmx:Diagrams>
+      <edmx:Diagram Name="Model1" DiagramId="fb56eb2737b649a28bb70e15cd6347ec" ZoomLevel="68">
+        <edmx:EntityTypeShape EntityType="YPModel.Roles" PointX="0.5" PointY="0.5" Width="2"/>
+        <edmx:EntityTypeShape EntityType="YPModel.Users" PointX="3.1" PointY="0.5" Width="2"/>
+        <edmx:EntityTypeShape EntityType="YPModel.Orders" PointX="5.7" PointY="0.5" Width="2"/>
+        <edmx:EntityTypeShape EntityType="YPModel.OrderItems" PointX="8.3" PointY="0.5" Width="2"/>
+        <edmx:EntityTypeShape EntityType="YPModel.Manufacturers" PointX="0.5" PointY="4.5" Width="2"/>
+        <edmx:EntityTypeShape EntityType="YPModel.Products" PointX="3.1" PointY="4.5" Width="2"/>
+        <edmx:EntityTypeShape EntityType="YPModel.ProductStock" PointX="5.7" PointY="4.5" Width="2"/>
+        <edmx:EntityTypeShape EntityType="YPModel.View_1" PointX="8.3" PointY="4.5" Width="2"/>
+        <edmx:EntityTypeShape EntityType="YPModel.Category" PointX="0.5" PointY="8.5" Width="2"/>
+        <edmx:EntityTypeShape EntityType="YPModel.Subcategory" PointX="3.1" PointY="8.5" Width="2"/>
+        <edmx:AssociationConnector Association="YPModel.FK_OrderItems_Orders"/>
+        <edmx:AssociationConnector Association="YPModel.FK_OrderItems_ProductStock"/>
+        <edmx:AssociationConnector Association="YPModel.FK_Orders_Users"/>
+        <edmx:AssociationConnector Association="YPModel.FK_Products_Manufacturers"/>
+        <edmx:AssociationConnector Association="YPModel.FK_Products_Subcategory"/>
+        <edmx:AssociationConnector Association="YPModel.FK_ProductStock_Products"/>
+        <edmx:AssociationConnector Association="YPModel.FK_Subcategory_Category"/>
+        <edmx:AssociationConnector Association="YPModel.FK_Users_Roles"/>
+      </edmx:Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
